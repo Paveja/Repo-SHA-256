@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome</title>
+  <style>
+    :root {
+      --bg: #f7f7f5;
+      --fg: #1d1d1f;
+      --muted: #5f6368;
+      --accent: #2563eb;
+      --border: #e5e5e2;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+    }
+    header, main, footer {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    header {
+      padding-top: 4rem;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin: 0 0 0.5rem;
+      line-height: 1.15;
+    }
+    .lead {
+      font-size: 1.2rem;
+      color: var(--muted);
+      margin: 0 0 2rem;
+    }
+    .cta {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .cta:hover,
+    .cta:focus-visible {
+      background: #1d4ed8;
+    }
+    .cta:focus-visible {
+      outline: 3px solid var(--fg);
+      outline-offset: 3px;
+    }
+    main {
+      padding-top: 3rem;
+      padding-bottom: 2rem;
+    }
+    .features {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      padding: 0;
+      list-style: none;
+      margin: 0;
+    }
+    .features li {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+    }
+    .features h2 {
+      font-size: 1.05rem;
+      margin: 0 0 0.35rem;
+    }
+    .features p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    footer {
+      padding-top: 2rem;
+      padding-bottom: 3rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+      border-top: 1px solid var(--border);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --fg: #f1f1f1;
+        --muted: #a0a4a8;
+        --accent: #60a5fa;
+        --border: #2c2c2e;
+        --card: #1c1c1e;
+      }
+      .cta { color: #0b1120; }
+      .cta:hover,
+      .cta:focus-visible { background: #93c5fd; }
+      .cta:focus-visible { outline-color: var(--fg); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to our site</h1>
+    <p class="lead">A simple, fast static page. Edit <code>index.html</code> to make it your own.</p>
+    <a class="cta" href="#features">Get started</a>
+  </header>
+
+  <main id="features">
+    <ul class="features">
+      <li>
+        <h2>Fast</h2>
+        <p>No frameworks, no build step. It loads as plain HTML and CSS.</p>
+      </li>
+      <li>
+        <h2>Responsive</h2>
+        <p>Adapts to phones, tablets and desktops without extra setup.</p>
+      </li>
+      <li>
+        <h2>Accessible</h2>
+        <p>Semantic markup, visible focus states and light or dark themes.</p>
+      </li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
