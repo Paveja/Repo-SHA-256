@@ -1,0 +1,3 @@
+Sample file for Repo-SHA-256.
+
+This is sample text. It was created to demonstrate a file added to the repository.
